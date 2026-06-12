@@ -1,0 +1,463 @@
+/* ==========================
+   APL MARKET VALUE
+   STYLE.CSS
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --bg:#07111f;
+    --card:#101b2d;
+    --card2:#172338;
+
+    --accent:#2d7fff;
+
+    --gold:#FFD700;
+    --silver:#C0C0C0;
+    --bronze:#CD7F32;
+
+    --text:#ffffff;
+    --text2:#b8c4d6;
+
+    --success:#00ff88;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.background{
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(
+        circle at top,
+        #1746a2,
+        #07111f 60%
+    );
+
+    z-index:-1;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:20px;
+
+    padding:25px 50px;
+}
+
+.logo-section h1{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.logo-section p{
+    color:var(--text2);
+    margin-top:5px;
+}
+
+.header-actions{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+#searchInput{
+    width:320px;
+
+    padding:12px 15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:var(--card);
+    color:white;
+
+    outline:none;
+}
+
+#searchInput:focus{
+    border:1px solid var(--accent);
+}
+
+#adminBtn,
+#addPlayerBtn{
+    border:none;
+
+    background:var(--accent);
+
+    color:white;
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+#adminBtn:hover,
+#addPlayerBtn:hover{
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   PODIUM
+========================== */
+
+.podium-section{
+    padding:20px 40px;
+}
+
+.podium-section h2{
+    margin-bottom:20px;
+}
+
+.podium{
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.podium-card{
+
+    width:260px;
+
+    min-height:280px;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(12px);
+
+    transition:.3s;
+}
+
+.podium-card:hover{
+    transform:translateY(-8px);
+}
+
+.gold{
+    border:2px solid var(--gold);
+}
+
+.silver{
+    border:2px solid var(--silver);
+}
+
+.bronze{
+    border:2px solid var(--bronze);
+}
+
+.podium-player{
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-bottom:10px;
+}
+
+.rank-medal{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.player-name{
+    font-size:1.2rem;
+    font-weight:600;
+}
+
+.player-team{
+    color:var(--text2);
+    margin-top:5px;
+}
+
+.player-value{
+    color:var(--success);
+    font-weight:700;
+    margin-top:10px;
+}
+
+/* ==========================
+   RANKING
+========================== */
+
+.ranking-section{
+    padding:20px 40px 50px;
+}
+
+.ranking-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.table-container{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:
+    rgba(255,255,255,.04);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    overflow:hidden;
+}
+
+thead{
+    background:#123a8d;
+}
+
+th{
+    text-align:left;
+    padding:18px;
+}
+
+td{
+    padding:16px;
+}
+
+tbody tr{
+    border-bottom:
+    1px solid rgba(255,255,255,.05);
+
+    transition:.3s;
+}
+
+tbody tr:hover{
+    background:
+    rgba(255,255,255,.04);
+}
+
+.player-cell,
+.team-cell,
+.nation-cell{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.player-cell img{
+    width:45px;
+    height:45px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+.team-cell img,
+.nation-cell img{
+    width:30px;
+    height:30px;
+
+    object-fit:contain;
+}
+
+.value{
+    color:var(--success);
+    font-weight:700;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.edit-btn{
+    background:#2d7fff;
+}
+
+.delete-btn{
+    background:#ff4747;
+}
+
+.edit-btn,
+.delete-btn{
+    border:none;
+
+    color:white;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    margin-right:5px;
+}
+
+/* ==========================
+   MODAL
+========================== */
+
+.modal{
+    display:none;
+
+    position:fixed;
+    inset:0;
+
+    background:
+    rgba(0,0,0,.8);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:999;
+}
+
+.modal-content{
+
+    width:500px;
+    max-width:95%;
+
+    background:var(--card);
+
+    padding:25px;
+
+    border-radius:20px;
+}
+
+.modal-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:15px;
+}
+
+#closeModal{
+    background:none;
+    border:none;
+
+    color:white;
+
+    font-size:1.3rem;
+
+    cursor:pointer;
+}
+
+.modal-content input{
+
+    width:100%;
+
+    margin-bottom:12px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--card2);
+
+    color:white;
+}
+
+#savePlayer{
+
+    width:100%;
+
+    border:none;
+
+    background:#00c96d;
+
+    color:white;
+
+    font-weight:600;
+
+    padding:13px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    padding:25px;
+    border-top:
+    1px solid rgba(255,255,255,.05);
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    color:var(--text2);
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .header-actions{
+        width:100%;
+        flex-direction:column;
+    }
+
+    #searchInput{
+        width:100%;
+    }
+
+    .ranking-section,
+    .podium-section{
+        padding:20px;
+    }
+
+    .footer-content{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+}

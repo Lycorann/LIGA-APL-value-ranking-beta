@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>APL Market Value Ranking</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <header>
+
+        <div class="logo-section">
+
+            <h1>
+                🏆 APL Market Value
+            </h1>
+
+            <p>
+                Ranking Oficial de Valor de Mercado
+            </p>
+
+        </div>
+
+        <div class="header-actions">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Buscar jugador, equipo o nacionalidad..."
+            >
+
+            <button id="adminBtn">
+                Panel Admin
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="podium-section">
+
+            <h2>
+                Top 3 Más Valiosos
+            </h2>
+
+            <div class="podium">
+
+                <div
+                    class="podium-card silver"
+                    id="secondPlace">
+                </div>
+
+                <div
+                    class="podium-card gold"
+                    id="firstPlace">
+                </div>
+
+                <div
+                    class="podium-card bronze"
+                    id="thirdPlace">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ranking-section">
+
+            <div class="ranking-header">
+
+                <h2>
+                    Ranking General
+                </h2>
+
+                <button
+                    id="addPlayerBtn"
+                    style="display:none;">
+                    + Agregar Jugador
+                </button>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>#</th>
+
+                            <th>Jugador</th>
+
+                            <th>Posición</th>
+
+                            <th>Equipo</th>
+
+                            <th>Nacionalidad</th>
+
+                            <th>Valor Mercado</th>
+
+                            <th>Acciones</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="rankingBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL -->
+
+    <div
+        class="modal"
+        id="playerModal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2>
+                    Jugador APL
+                </h2>
+
+                <button id="closeModal">
+                    ✕
+                </button>
+
+            </div>
+
+            <input
+                id="playerName"
+                placeholder="Nombre del jugador">
+
+            <input
+                id="playerPosition"
+                placeholder="Posición">
+
+            <input
+                id="playerTeam"
+                placeholder="Nombre completo del equipo">
+
+            <input
+                id="playerTeamLogo"
+                placeholder="URL del escudo">
+
+            <input
+                id="playerNationality"
+                placeholder="Nacionalidad">
+
+            <input
+                id="playerFlag"
+                placeholder="URL de la bandera">
+
+            <input
+                id="playerPhoto"
+                placeholder="URL de la foto">
+
+            <input
+                id="playerValue"
+                type="number"
+                placeholder="Valor de mercado">
+
+            <button id="savePlayer">
+                Guardar Jugador
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <span>
+                APL Market Value Ranking © 2026
+            </span>
+
+            <span>
+                Sistema Oficial Liga APL
+            </span>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
